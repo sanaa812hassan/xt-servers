@@ -1,1 +1,21 @@
-{"custom": [{"id": "custom-1798413209208-yb4i6r", "created_date": "2026-12-27T23:13:29.208Z", "identifier": "1003596", "identifier_type": "tmdb", "media_type": "movie", "media_title": null, "server_name": "المصري 1080p ترجمة محروقة", "embed_url": "https://xt-xtp.fly.dev/api/local-file/avengers-doomsday-1080p-egyptian-xt-v3.mp4", "iframe_code": null, "download_url": null, "season": 0, "episode": 0, "added_by": "المدير الرئيسي"}], "builtin": [], "updated_at": "2026-12-27T23:20:00Z"}
+{
+  "custom": [
+    {
+      "id": "custom-1798413209208-yb4i6r",
+      "created_date": "2026-12-27T23:13:29.208Z",
+      "identifier": "1003596",
+      "identifier_type": "tmdb",
+      "media_type": "movie",
+      "media_title": null,
+      "server_name": "المصري 1080p ترجمة محروقة",
+      "embed_url": "https://xt-xtp.fly.dev/?url=https%3A%2F%2Fxt-xtp.fly.dev%2Fapi%2Flocal-file%2Favengers-doomsday-1080p-egyptian-xt-v3.mp4&embed=1&auto=0&tmdb=1003596&direct=1",
+      "iframe_code": null,
+      "download_url": null,
+      "season": 0,
+      "episode": 0,
+      "added_by": "المدير الرئيسي"
+    }
+  ],
+  "builtin": [],
+  "updated_at": "2026-12-27T23:55:00Z"
+}
