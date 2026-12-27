@@ -7,7 +7,7 @@
       "identifier_type": "tmdb",
       "media_type": "movie",
       "media_title": null,
-      "server_name": "المصري 1080p ترجمة محروقة",
+      "server_name": "HDTS EG SUB",
       "embed_url": "https://xt-xtp.fly.dev/?url=https%3A%2F%2Fxt-xtp.fly.dev%2Fapi%2Flocal-file%2Favengers-doomsday-1080p-egyptian-xt-v3.mp4&embed=1&auto=0&tmdb=1003596&direct=1",
       "iframe_code": null,
       "download_url": null,
@@ -17,5 +17,5 @@
     }
   ],
   "builtin": [],
-  "updated_at": "2026-12-27T23:55:00Z"
+  "updated_at": "2026-12-28T00:10:00Z"
 }
