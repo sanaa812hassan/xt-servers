@@ -1,6 +1,21 @@
 {
   "custom": [
     {
+      "id": "custom-1798416271344-ahyb54",
+      "created_date": "2026-12-28T00:04:31.344Z",
+      "identifier": "1260649",
+      "identifier_type": "tmdb",
+      "media_type": "movie",
+      "media_title": "جومانجي: عالم مفتوح",
+      "server_name": "HDTS",
+      "embed_url": "https://xt-xtp.fly.dev/?url=https%3A%2F%2Fxt-xtp.fly.dev%2Fapi%2Flookmovie2%2Fstream%2Ftmdb-1260649.m3u8&embed=1&auto=0&tmdb=1260649&tmdbType=movie&subtitles=%5B%7B%22label%22%3A%22%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%22%2C%22lan%22%3A%22ar%22%2C%22url%22%3A%22https%3A%2F%2Fvbcdn.seocloud.biz%2Fvideo%2F2026-12-25%2F85e9a2dbdb12ec65841867d158836d21.srt%22%7D%2C%7B%22label%22%3A%22%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%28%D9%85%D8%B5%D8%B1%D9%8A%D8%A9%29%22%2C%22lan%22%3A%22ar-EG%22%2C%22url%22%3A%22https%3A%2F%2Fvbcdn.seocloud.biz%2Fvideo%2F2026-12-27%2F57394c9e393173cfc60dacaff9525f1b.srt%22%7D%5D",
+      "iframe_code": null,
+      "download_url": null,
+      "season": 0,
+      "episode": 0,
+      "added_by": "المدير الرئيسي"
+    },
+    {
       "id": "custom-1798413209208-yb4i6r",
       "created_date": "2026-12-27T23:13:29.208Z",
       "identifier": "1003596",
@@ -17,6 +32,6 @@
     }
   ],
   "builtin": [],
-  "updated_at": "2026-12-28T00:25:00Z",
+  "updated_at": "2026-12-28T00:04:31.344Z",
   "admins": []
 }
