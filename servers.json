@@ -23,7 +23,7 @@
       "media_type": "movie",
       "media_title": "أفنجرز: ظهور دكتور دووم",
       "server_name": "4K",
-      "embed_url": "https://xt-xtp.fly.dev/?url=https%3A%2F%2Fvid-m3u8.pages.dev%2Fapi%2Fmovy%2Fplay%3Furl%3Dhttps%253A%252F%252Fwww.movy.sx%252Fmovie%252F1003596%253Fplay%3Dtrue%26p%3Dmiami%26q%3D1080p&embed=1&auto=0&tmdb=1003596&tmdbType=movie&subtitles=%5B%7B%22label%22%3A%22%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%22%2C%22lan%22%3A%22ar%22%2C%22url%22%3A%22https%3A%2F%2Fxt-xtp.fly.dev%2Fapi%2Fopensubtitles%2Fdownload%3Flink%3Dhttps%3A%2F%2Ffiles.catbox.moe%2Fa7f5o5.srt%22%7D%2C%7B%22label%22%3A%22%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%28%D9%85%D8%B5%D8%B1%D9%8A%D8%A9%29%22%2C%22lan%22%3A%22ar-EG%22%2C%22url%22%3A%22https%3A%2F%2Fxt-xtp.fly.dev%2Fapi%2Fopensubtitles%2Fdownload%3Flink%3Dhttps%3A%2F%2Ffiles.catbox.moe%2Fo1xlc4.srt%22%7D%5D",
+      "embed_url": "https://xt-xtp.fly.dev/?embed=1&auto=0&url2160=https%3A%2F%2Fxt-m3u8.fly.dev%2Fapi%2Fmovy%2Fplay%3Furl%3Dhttps%253A%252F%252Fwww.movy.sx%252Fmovie%252F1003596%253Fplay%253Dtrue%26p%3Dmiami%26q%3D2160p&defq=2160&direct=1&hls=1&tmdb=1003596&tmdbType=movie",
       "iframe_code": null,
       "download_url": null,
       "season": 0,
@@ -38,7 +38,7 @@
       "media_type": "movie",
       "media_title": "أفنجرز: ظهور دكتور دووم",
       "server_name": "HD",
-      "embed_url": "https://xt-xtp.fly.dev/?embed=1&auto=0&url1080=https%3A%2F%2Fxt-xtd.fly.dev%2Fapi%2Fstream%3FsubjectId%3D1319930206253107928%26detailPath%3Davengers-doomsday-SNBeotfivz1%26se%3D0%26ep%3D0%26res%3D1080%26locale%3Dar&defq=1080&direct=1&cdn=hakunaymatata.com&subtitles=%5B%7B%22label%22%3A%22%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%22%2C%22lan%22%3A%22ar%22%2C%22url%22%3A%22https%3A%2F%2Fxt-xtd.fly.dev%2Fapi%2Fsub%3FsubjectId%3D1319930206253107928%26detailPath%3Davengers-doomsday-SNBeotfivz1%26se%3D0%26ep%3D0%26lan%3Dar%26locale%3Dar%22%7D%2C%7B%22label%22%3A%22English%22%2C%22lan%22%3A%22en%22%2C%22url%22%3A%22https%3A%2F%2Fxt-xtd.fly.dev%2Fapi%2Fsub%3FsubjectId%3D1319930206253107928%26detailPath%3Davengers-doomsday-SNBeotfivz1%26se%3D0%26ep%3D0%26lan%3Den%26locale%3Dar%22%7D%2C%7B%22label%22%3A%22Fran%C3%A7ais%22%2C%22lan%22%3A%22fr%22%2C%22url%22%3A%22https%3A%2F%2Fxt-xtd.fly.dev%2Fapi%2Fsub%3FsubjectId%3D1319930206253107928%26detailPath%3Davengers-doomsday-SNBeotfivz1%26se%3D0%26ep%3D0%26lan%3Dfr%26locale%3Dar%22%7D%2C%7B%22label%22%3A%22%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80%22%2C%22lan%22%3A%22hi%22%2C%22url%22%3A%22https%3A%2F%2Fxt-xtd.fly.dev%2Fapi%2Fsub%3FsubjectId%3D1319930206253107928%26detailPath%3Davengers-doomsday-SNBeotfivz1%26se%3D0%26ep%3D0%26lan%3Dhi%26locale%3Dar%22%7D%2C%7B%22label%22%3A%22Espa%C3%B1ol%22%2C%22lan%22%3A%22es%22%2C%22url%22%3A%22https%3A%2F%2Fxt-xtd.fly.dev%2Fapi%2Fsub%3FsubjectId%3D1319930206253107928%26detailPath%3Davengers-doomsday-SNBeotfivz1%26se%3D0%26ep%3D0%26lan%3Des%26locale%3Dar%22%7D%5D&tmdb=1003596&tmdbType=movie",
+      "embed_url": "https://xt-xtp.fly.dev/?url=https%3A%2F%2Fvid-m3u8.pages.dev%2Fapi%2Fmovy%2Fplay%3Furl%3Dhttps%253A%252F%252Fwww.movy.sx%252Fmovie%252F1003596%253Fplay%3Dtrue%26p%3Dmiami%26q%3D1080p&embed=1&auto=0&tmdb=1003596&tmdbType=movie&subtitles=%5B%7B%22label%22%3A%22%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%22%2C%22lan%22%3A%22ar%22%2C%22url%22%3A%22https%3A%2F%2Fxt-xtp.fly.dev%2Fapi%2Fopensubtitles%2Fdownload%3Flink%3Dhttps%3A%2F%2Ffiles.catbox.moe%2Fa7f5o5.srt%22%7D%2C%7B%22label%22%3A%22%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%28%D9%85%D8%B5%D8%B1%D9%8A%D8%A9%29%22%2C%22lan%22%3A%22ar-EG%22%2C%22url%22%3A%22https%3A%2F%2Fxt-xtp.fly.dev%2Fapi%2Fopensubtitles%2Fdownload%3Flink%3Dhttps%3A%2F%2Ffiles.catbox.moe%2Fo1xlc4.srt%22%7D%5D",
       "iframe_code": null,
       "download_url": null,
       "season": 0,
@@ -47,6 +47,6 @@
     }
   ],
   "builtin": [],
-  "updated_at": "2027-01-01T23:11:04.068Z",
+  "updated_at": "2027-01-01T23:12:43.159Z",
   "admins": []
 }
