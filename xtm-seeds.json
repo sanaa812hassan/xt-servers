@@ -1,0 +1,124 @@
+{
+ "entries": [
+  {
+   "subjectId": "1319930206253107928",
+   "detailPath": "avengers-doomsday-SNBeotfivz1",
+   "se": 0,
+   "ep": 0,
+   "versions": [
+    {
+     "subjectId": "1319930206253107928",
+     "streams": [
+      {
+       "resolution": 1080,
+       "size": 436279283,
+       "url": "https://bcdnt.hakunaymatata.com/bt/6fda1772aa71b649ccacfa97aacfb989.mp4?sign=8bee8b1caf5f4165c0b375ec4abc2cbb&t=1798832778",
+       "codecName": "h264",
+       "vipLocked": false,
+       "id": ""
+      },
+      {
+       "resolution": 480,
+       "size": 436279283,
+       "url": "https://bcdnt.hakunaymatata.com/bt/6fda1772aa71b649ccacfa97aacfb989.mp4?sign=8bee8b1caf5f4165c0b375ec4abc2cbb&t=1798832778",
+       "codecName": "h264",
+       "vipLocked": false,
+       "id": ""
+      },
+      {
+       "resolution": 360,
+       "size": 0,
+       "url": "https://bcdnt.hakunaymatata.com/bt/2f67de2729b5884a99e9193f69a95bc2.mp4?sign=42b0003465333fb26991fdf2bc6e778a&t=1798829717",
+       "codecName": "h264",
+       "vipLocked": false,
+       "id": ""
+      }
+     ],
+     "captions": [
+      {
+       "lan": "ar",
+       "lanName": "العربية",
+       "url": "https://cacdn.hakunaymatata.com/msubt/f43cf5026074a791f4e4a77133675635.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk5NDM3Nzg1fX19XX0_&Signature=I-LnZALdC7KjTUX7mUWIRzu9scLLbXfqEQav0CsBUAuZjJKd99owhqbyoRMe~suS12tNKkbP5H8SQ99xN-ufnIQnC6OV439BqspaLDAmTFp8jXsorZ94~RnJlnOqH69wF27-2VG7TyvD9brd7R-idixed~dQ0wDhwOv-azzv8GnwKv4F3IVRX5-2aQgiyXWRYF56PY9M6fbLfEtdlAa2NzMdWy~g3oAfFr-LhVT9kgvuzqfXcGGO~e-ar7Vu0VEn28DHPa~sSp~4G-cQHvk3OFMIhv0xuIJF4whcbC1M1ymFP-g97BwthmTzAZmeDl6By7bVKatGSYq72C6ZWDnNNQ__&Key-Pair-Id=KMHN1LQ1HEUPL"
+      },
+      {
+       "lan": "en",
+       "lanName": "English",
+       "url": "https://cacdn.hakunaymatata.com/subtitle/360914d3a5b9b9e8b6e2a2c0b52a42dd.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk5NDM3Nzk2fX19XX0_&Signature=fI32tBsn9sAF9iuUK4zJPFoPRWDHtAODQvFFzVOrVz5Fpxtjwvm5CX0BTwSBSrd0UJXIOlq8GaPv-mlSl0HhpoMOtmeIEmG0FzruzJ2TLR9HC5p4QAlOLXhj4R5ilwXQm7ehRrYQaIj4BBuLGBHk7GSRna3JcoOrOGNcwnTaow5VeI3kcT3MmSHV2lnvjkHr8y1eFJncMIo6q50W6YfCHqkzPadNpx7a5thlZYY7Fzsz0-V21iob-AAED~j-cxJWjx8sv15WxO5QepU6-7eo3~H5uF6nWi-PwX7vh85-V7az8RRBIMJ4RpTKrR~Xj6rTUnruuYPOsT5jdmka0hD0og__&Key-Pair-Id=KMHN1LQ1HEUPL"
+      },
+      {
+       "lan": "fr",
+       "lanName": "Français",
+       "url": "https://cacdn.hakunaymatata.com/msubt/fe4bcaa132854a9f4ba1f8153d84bd7c.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk5NDM3Nzg1fX19XX0_&Signature=I-LnZALdC7KjTUX7mUWIRzu9scLLbXfqEQav0CsBUAuZjJKd99owhqbyoRMe~suS12tNKkbP5H8SQ99xN-ufnIQnC6OV439BqspaLDAmTFp8jXsorZ94~RnJlnOqH69wF27-2VG7TyvD9brd7R-idixed~dQ0wDhwOv-azzv8GnwKv4F3IVRX5-2aQgiyXWRYF56PY9M6fbLfEtdlAa2NzMdWy~g3oAfFr-LhVT9kgvuzqfXcGGO~e-ar7Vu0VEn28DHPa~sSp~4G-cQHvk3OFMIhv0xuIJF4whcbC1M1ymFP-g97BwthmTzAZmeDl6By7bVKatGSYq72C6ZWDnNNQ__&Key-Pair-Id=KMHN1LQ1HEUPL"
+      },
+      {
+       "lan": "hi",
+       "lanName": "हिन्दी",
+       "url": "https://cacdn.hakunaymatata.com/msubt/72d43b26690ecff07a49ce3295d5e667.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk5NDM3Nzg1fX19XX0_&Signature=I-LnZALdC7KjTUX7mUWIRzu9scLLbXfqEQav0CsBUAuZjJKd99owhqbyoRMe~suS12tNKkbP5H8SQ99xN-ufnIQnC6OV439BqspaLDAmTFp8jXsorZ94~RnJlnOqH69wF27-2VG7TyvD9brd7R-idixed~dQ0wDhwOv-azzv8GnwKv4F3IVRX5-2aQgiyXWRYF56PY9M6fbLfEtdlAa2NzMdWy~g3oAfFr-LhVT9kgvuzqfXcGGO~e-ar7Vu0VEn28DHPa~sSp~4G-cQHvk3OFMIhv0xuIJF4whcbC1M1ymFP-g97BwthmTzAZmeDl6By7bVKatGSYq72C6ZWDnNNQ__&Key-Pair-Id=KMHN1LQ1HEUPL"
+      },
+      {
+       "lan": "es",
+       "lanName": "Español",
+       "url": "https://cacdn.hakunaymatata.com/msubt/2aeb5eae0efc7c854a122b6b123c9bba.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk5NDM3Nzg1fX19XX0_&Signature=I-LnZALdC7KjTUX7mUWIRzu9scLLbXfqEQav0CsBUAuZjJKd99owhqbyoRMe~suS12tNKkbP5H8SQ99xN-ufnIQnC6OV439BqspaLDAmTFp8jXsorZ94~RnJlnOqH69wF27-2VG7TyvD9brd7R-idixed~dQ0wDhwOv-azzv8GnwKv4F3IVRX5-2aQgiyXWRYF56PY9M6fbLfEtdlAa2NzMdWy~g3oAfFr-LhVT9kgvuzqfXcGGO~e-ar7Vu0VEn28DHPa~sSp~4G-cQHvk3OFMIhv0xuIJF4whcbC1M1ymFP-g97BwthmTzAZmeDl6By7bVKatGSYq72C6ZWDnNNQ__&Key-Pair-Id=KMHN1LQ1HEUPL"
+      }
+     ]
+    },
+    {
+     "subjectId": "4900565155295249784",
+     "streams": [
+      {
+       "resolution": 1080,
+       "size": 436279283,
+       "url": "https://bcdnt.hakunaymatata.com/bt/6fda1772aa71b649ccacfa97aacfb989.mp4?sign=8bee8b1caf5f4165c0b375ec4abc2cbb&t=1798832778",
+       "codecName": "h264",
+       "vipLocked": false,
+       "id": ""
+      },
+      {
+       "resolution": 480,
+       "size": 436279283,
+       "url": "https://bcdnt.hakunaymatata.com/bt/6fda1772aa71b649ccacfa97aacfb989.mp4?sign=8bee8b1caf5f4165c0b375ec4abc2cbb&t=1798832778",
+       "codecName": "h264",
+       "vipLocked": false,
+       "id": ""
+      },
+      {
+       "resolution": 360,
+       "size": 0,
+       "url": "https://bcdnt.hakunaymatata.com/bt/2f67de2729b5884a99e9193f69a95bc2.mp4?sign=42b0003465333fb26991fdf2bc6e778a&t=1798829717",
+       "codecName": "h264",
+       "vipLocked": false,
+       "id": ""
+      }
+     ],
+     "captions": [
+      {
+       "lan": "ar",
+       "lanName": "العربية",
+       "url": "https://cacdn.hakunaymatata.com/msubt/f43cf5026074a791f4e4a77133675635.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk5NDM3Nzg1fX19XX0_&Signature=I-LnZALdC7KjTUX7mUWIRzu9scLLbXfqEQav0CsBUAuZjJKd99owhqbyoRMe~suS12tNKkbP5H8SQ99xN-ufnIQnC6OV439BqspaLDAmTFp8jXsorZ94~RnJlnOqH69wF27-2VG7TyvD9brd7R-idixed~dQ0wDhwOv-azzv8GnwKv4F3IVRX5-2aQgiyXWRYF56PY9M6fbLfEtdlAa2NzMdWy~g3oAfFr-LhVT9kgvuzqfXcGGO~e-ar7Vu0VEn28DHPa~sSp~4G-cQHvk3OFMIhv0xuIJF4whcbC1M1ymFP-g97BwthmTzAZmeDl6By7bVKatGSYq72C6ZWDnNNQ__&Key-Pair-Id=KMHN1LQ1HEUPL"
+      },
+      {
+       "lan": "en",
+       "lanName": "English",
+       "url": "https://cacdn.hakunaymatata.com/subtitle/360914d3a5b9b9e8b6e2a2c0b52a42dd.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9zdWJ0aXRsZS8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk5NDM3Nzk2fX19XX0_&Signature=fI32tBsn9sAF9iuUK4zJPFoPRWDHtAODQvFFzVOrVz5Fpxtjwvm5CX0BTwSBSrd0UJXIOlq8GaPv-mlSl0HhpoMOtmeIEmG0FzruzJ2TLR9HC5p4QAlOLXhj4R5ilwXQm7ehRrYQaIj4BBuLGBHk7GSRna3JcoOrOGNcwnTaow5VeI3kcT3MmSHV2lnvjkHr8y1eFJncMIo6q50W6YfCHqkzPadNpx7a5thlZYY7Fzsz0-V21iob-AAED~j-cxJWjx8sv15WxO5QepU6-7eo3~H5uF6nWi-PwX7vh85-V7az8RRBIMJ4RpTKrR~Xj6rTUnruuYPOsT5jdmka0hD0og__&Key-Pair-Id=KMHN1LQ1HEUPL"
+      },
+      {
+       "lan": "fr",
+       "lanName": "Français",
+       "url": "https://cacdn.hakunaymatata.com/msubt/fe4bcaa132854a9f4ba1f8153d84bd7c.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk5NDM3Nzg1fX19XX0_&Signature=I-LnZALdC7KjTUX7mUWIRzu9scLLbXfqEQav0CsBUAuZjJKd99owhqbyoRMe~suS12tNKkbP5H8SQ99xN-ufnIQnC6OV439BqspaLDAmTFp8jXsorZ94~RnJlnOqH69wF27-2VG7TyvD9brd7R-idixed~dQ0wDhwOv-azzv8GnwKv4F3IVRX5-2aQgiyXWRYF56PY9M6fbLfEtdlAa2NzMdWy~g3oAfFr-LhVT9kgvuzqfXcGGO~e-ar7Vu0VEn28DHPa~sSp~4G-cQHvk3OFMIhv0xuIJF4whcbC1M1ymFP-g97BwthmTzAZmeDl6By7bVKatGSYq72C6ZWDnNNQ__&Key-Pair-Id=KMHN1LQ1HEUPL"
+      },
+      {
+       "lan": "hi",
+       "lanName": "हिन्दी",
+       "url": "https://cacdn.hakunaymatata.com/msubt/72d43b26690ecff07a49ce3295d5e667.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk5NDM3Nzg1fX19XX0_&Signature=I-LnZALdC7KjTUX7mUWIRzu9scLLbXfqEQav0CsBUAuZjJKd99owhqbyoRMe~suS12tNKkbP5H8SQ99xN-ufnIQnC6OV439BqspaLDAmTFp8jXsorZ94~RnJlnOqH69wF27-2VG7TyvD9brd7R-idixed~dQ0wDhwOv-azzv8GnwKv4F3IVRX5-2aQgiyXWRYF56PY9M6fbLfEtdlAa2NzMdWy~g3oAfFr-LhVT9kgvuzqfXcGGO~e-ar7Vu0VEn28DHPa~sSp~4G-cQHvk3OFMIhv0xuIJF4whcbC1M1ymFP-g97BwthmTzAZmeDl6By7bVKatGSYq72C6ZWDnNNQ__&Key-Pair-Id=KMHN1LQ1HEUPL"
+      },
+      {
+       "lan": "es",
+       "lanName": "Español",
+       "url": "https://cacdn.hakunaymatata.com/msubt/2aeb5eae0efc7c854a122b6b123c9bba.srt?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jYWNkbi5oYWt1bmF5bWF0YXRhLmNvbS9tc3VidC8qIiwiQ29uZGl0aW9uIjp7IkRhdGVMZXNzVGhhbiI6eyJBV1M6RXBvY2hUaW1lIjoxNzk5NDM3Nzg1fX19XX0_&Signature=I-LnZALdC7KjTUX7mUWIRzu9scLLbXfqEQav0CsBUAuZjJKd99owhqbyoRMe~suS12tNKkbP5H8SQ99xN-ufnIQnC6OV439BqspaLDAmTFp8jXsorZ94~RnJlnOqH69wF27-2VG7TyvD9brd7R-idixed~dQ0wDhwOv-azzv8GnwKv4F3IVRX5-2aQgiyXWRYF56PY9M6fbLfEtdlAa2NzMdWy~g3oAfFr-LhVT9kgvuzqfXcGGO~e-ar7Vu0VEn28DHPa~sSp~4G-cQHvk3OFMIhv0xuIJF4whcbC1M1ymFP-g97BwthmTzAZmeDl6By7bVKatGSYq72C6ZWDnNNQ__&Key-Pair-Id=KMHN1LQ1HEUPL"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
