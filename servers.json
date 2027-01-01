@@ -16,21 +16,6 @@
       "added_by": "المدير الرئيسي"
     },
     {
-      "id": "custom-1798413209208-yb4i6r",
-      "created_date": "2026-12-27T23:13:29.208Z",
-      "identifier": "1003596",
-      "identifier_type": "tmdb",
-      "media_type": "movie",
-      "media_title": "أفنجرز: ظهور دكتور دووم",
-      "server_name": "HDTS EG SUB",
-      "embed_url": "https://xt-xtp.fly.dev/?url=https%3A%2F%2Fxt-xtp.fly.dev%2Fapi%2Flookmovie2%2Fstream%2Ftmdb-1003596.m3u8&embed=1&auto=0&tmdb=1003596&tmdbType=movie",
-      "iframe_code": null,
-      "download_url": "https://gofile.io/d/fzVcyeBr",
-      "season": 0,
-      "episode": 0,
-      "added_by": "المدير الرئيسي"
-    },
-    {
       "id": "custom-1798831508763-k4n2q1",
       "created_date": "1798831507763Z",
       "identifier": "1003596",
@@ -62,6 +47,6 @@
     }
   ],
   "builtin": [],
-  "updated_at": "1798831508763Z",
+  "updated_at": "2027-01-01T19:31:17.510Z",
   "admins": []
 }
